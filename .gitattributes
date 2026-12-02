@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+*.sp text eol=lf
+*.md text eol=lf
+*.cfg text eol=crlf

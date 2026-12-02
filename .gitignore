@@ -1,0 +1,6 @@
+dist/
+*.zip
+*.smx
+*.bak
+*.tmp
+logs/
